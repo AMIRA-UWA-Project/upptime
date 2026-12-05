@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/tailingsmonitoring.systemhealthlab.com.ico",
     "slug": "tailings-monitoring-website",
     "status": "down",
-    "uptime": "79.38%",
+    "uptime": "79.32%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "0.02%",
-    "time": 1687,
+    "uptimeYear": "0.00%",
+    "time": 1690,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1037,
+    "timeYear": 1029,
     "dailyMinutesDown": {
-      "2026-12-04": 4,
+      "2026-12-05": 389,
+      "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
@@ -379,8 +380,7 @@
       "2025-12-09": 1440,
       "2025-12-08": 1440,
       "2025-12-07": 1440,
-      "2025-12-06": 1440,
-      "2025-12-05": 1440
+      "2025-12-06": 1440
     }
   }
 ]
